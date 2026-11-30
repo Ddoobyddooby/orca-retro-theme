@@ -1,0 +1,121 @@
+{
+  "schemaVersion": 1,
+  "base": "dark",
+  "tokens": {
+    "--background": "#000088",
+    "--editor-surface": "#0000aa",
+    "--foreground": "#ffffff",
+    "--card": "#000088",
+    "--card-foreground": "#ffffff",
+    "--popover": "#000088",
+    "--popover-foreground": "#ffffff",
+    "--primary": "#ffff55",
+    "--primary-foreground": "#000000",
+    "--secondary": "#0000aa",
+    "--secondary-foreground": "#ffffff",
+    "--muted": "#000088",
+    "--muted-foreground": "#aaaaaa",
+    "--accent": "#00aaaa",
+    "--accent-foreground": "#000000",
+    "--border": "#aaaaaa",
+    "--input": "#0000aa",
+    "--ring": "#ffff55",
+    "--chart-1": "#ffff55",
+    "--chart-2": "#55ff55",
+    "--chart-3": "#55ffff",
+    "--chart-4": "#ff55ff",
+    "--chart-5": "#ffaa00",
+    "--sidebar": "#000088",
+    "--sidebar-foreground": "#ffffff",
+    "--sidebar-primary": "#ffff55",
+    "--sidebar-primary-foreground": "#000000",
+    "--sidebar-accent": "#00aaaa",
+    "--sidebar-accent-foreground": "#000000",
+    "--sidebar-border": "#aaaaaa",
+    "--sidebar-ring": "#ffff55",
+    "--worktree-sidebar": "#000088",
+    "--worktree-sidebar-foreground": "#ffffff",
+    "--worktree-sidebar-accent": "#00aaaa",
+    "--worktree-sidebar-accent-foreground": "#000000",
+    "--worktree-sidebar-border": "#000088",
+    "--worktree-sidebar-ring": "#ffff55",
+    "--tab-bar": "#000070",
+    "--tab-active": "#0000aa",
+    "--tab-active-foreground": "#ffffff",
+    "--tab-active-indicator": "#ffff55",
+    "--tab-inactive": "#000070",
+    "--tab-inactive-foreground": "#aaaaaa",
+    "--split-divider": "#aaaaaa",
+    "--split-divider-hover": "#ffff55",
+    "--editor-selection": "#00aaaa88",
+    "--text-link": "#55ffff",
+    "--host-badge": "#ffff55",
+    "--host-badge-foreground": "#000000",
+    "--worktree-sidebar-active": "#00aaaa",
+    "--worktree-sidebar-active-border": "#00aaaa",
+    "--git-decoration-added": "#55ff55",
+    "--git-decoration-modified": "#ffff55",
+    "--git-decoration-deleted": "#ff5555",
+    "--git-decoration-renamed": "#55ffff",
+    "--git-decoration-untracked": "#ff55ff",
+    "--git-decoration-copied": "#ffaa00",
+    "--git-decoration-ignored": "#aaaaaa",
+    "--diff-added": "#55ff55",
+    "--diff-removed": "#ff5555"
+  },
+  "tokenColors": [
+    {
+      "scope": "comment",
+      "settings": {
+        "foreground": "#aaaaaa",
+        "fontStyle": "italic"
+      }
+    },
+    {
+      "scope": [
+        "keyword",
+        "storage"
+      ],
+      "settings": {
+        "foreground": "#ffff55",
+        "fontStyle": "bold"
+      }
+    },
+    {
+      "scope": [
+        "string",
+        "markup.inline.raw"
+      ],
+      "settings": {
+        "foreground": "#55ff55"
+      }
+    },
+    {
+      "scope": [
+        "constant",
+        "constant.numeric"
+      ],
+      "settings": {
+        "foreground": "#ff55ff"
+      }
+    },
+    {
+      "scope": [
+        "entity.name.function",
+        "support.function"
+      ],
+      "settings": {
+        "foreground": "#55ffff"
+      }
+    },
+    {
+      "scope": [
+        "entity.name.type",
+        "support.type"
+      ],
+      "settings": {
+        "foreground": "#ffaa00"
+      }
+    }
+  ]
+}

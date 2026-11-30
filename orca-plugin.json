@@ -2,8 +2,8 @@
   "manifestVersion": 2,
   "id": "retro-98-theme",
   "name": "Retro 98",
-  "version": "1.0.0",
-  "description": "A retro 90s desktop look for Orca: silver panels, navy highlights, a black retro terminal and pixel-art file icons. Includes an app theme, a terminal theme and an icon theme.",
+  "version": "1.1.0",
+  "description": "A retro 90s desktop look for Orca: silver panels, navy highlights, a teal night variant, a classic blue-editor variant, a black retro terminal and pixel-art file icons.",
   "engines": {
     "orca": ">=1.4.246"
   },
@@ -17,8 +17,13 @@
       },
       {
         "id": "retro-98-theme-retro-dark",
-        "title": "Retro 98 (Dark slot)",
+        "title": "Retro 98 Night",
         "path": "themes/retro-dark.json"
+      },
+      {
+        "id": "retro-98-theme-blue-editor",
+        "title": "Retro 98 Blue Editor",
+        "path": "themes/blue-editor.json"
       }
     ],
     "terminalThemes": [
@@ -45,18 +50,28 @@
   "repository": "https://github.com/Ddoobyddooby/orca-retro-theme",
   "cover": {
     "path": "images/cover.png",
-    "alt": "Retro 98 theme in Orca: light gray panels, yellow folder icons and a black retro terminal"
+    "alt": "Retro 98 Night in Orca: dark panels with a teal highlight, a black editor and color-coded pixel folder icons"
   },
   "screenshots": [
     {
+      "path": "images/night_theme.png",
+      "alt": "Orca with the Retro 98 Night app theme, black editor with bright syntax colors and pixel file icons",
+      "caption": "Retro 98 Night: dark panels, teal highlight, color-coded folders"
+    },
+    {
+      "path": "images/blue_theme.png",
+      "alt": "Orca with the Retro 98 Blue Editor theme, deep blue editor with yellow keywords",
+      "caption": "Retro 98 Blue Editor: classic blue editor look"
+    },
+    {
       "path": "images/screenshot.png",
-      "alt": "Whole Orca screen with the Retro 98 app theme, icon theme and terminal theme",
-      "caption": "App theme, icons and retro terminal together"
+      "alt": "Orca with the light Retro 98 app theme, icon theme and terminal theme",
+      "caption": "Retro 98 (light): silver panels, navy highlights, retro terminal"
     },
     {
       "path": "images/explorer.png",
       "alt": "File explorer showing Retro 98 pixel folder and file icons",
-      "caption": "Pixel-art folder and file icons in the explorer"
+      "caption": "Pixel-art file and color-coded folder icons"
     }
   ],
   "author": {
